@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style/syle.css">
+</head>
+<body>
+    <header>
+        <h1>Mecanismos de Autenticação</h1>
+        <nav>
+            <button class="nav-btn" data-section="intro">Introdução</button>
+            <button class="nav-btn" data-section="fisica">Autenticação Física</button>
+            <button class="nav-btn" data-section="logica">Autenticação Lógica</button>
+            <button class="nav-btn" data-section="comparativo">Vantagens e Desvantagens</button>
+            <button class="nav-btn" data-section="conclusao">Conclusão</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="intro" class="active">
+            <h2>Introducão</h2>
+            <p>A autenticação é um processo essencial na segurança da informação, pois garante que o acesso a sistemas e recursos seja concedido apenas a usuários autorizados. 
+            Existem dois principais tipos de autenticação: física e lógica, cada uma com características e aplicações específicas.</p>
+        </section>
+
+        <section id="fisica">
+            <h2>Autenticação Física</h2>
+            <p>A autenticação física envolve o controle de acesso a espaços ou equipamentos por meio de dispositivos tangíveis, como:</p>
+            <ul>
+                <li>Cartões magnéticos ou de proximidade;</li>
+                <li>Crachás com RFID;</li>
+                <li>Leitores biométricos (impressão digital, reconhecimento facial ou íris);</li>
+                <li>Chaves eletrônicas e tokens de presença.</li>
+            </ul>
+            <p>Esses métodos são amplamente usados em ambientes corporativos, data centers e áreas restritas.</p>
+        </section>
+
+        <section id="logica">
+            <h2>Autenticação Lógica</h2>
+            <p>A autenticação lógica controla o acesso a sistemas digitais e informações. Alguns exemplos incluem:</p>
+            <ul>
+                <li>Usuário e senha (login tradicional);</li>
+                <li>Autenticação multifatorial (MFA);</li>
+                <li>Códigos temporários (OTP) enviados por SMS ou aplicativos;</li>
+                <li>Certificados digitais e chaves criptográficas.</li>
+            </ul>
+            <p>É a forma mais comum em sistemas de informação e serviços online.</p>
+        </section>
+
+        <section id="comparativo">
+            <h2>Vantagens e Desvantagens </h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Métodos</th>
+                        <th>Vantagens</th>
+                        <th>Desvantagens</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Autenticação Física</td>
+                        <td>Alta confiabilidade; Difícil de replicar; Controle direto de acesso</td>
+                        <td>Custos de implantação; Manutenção de equipamentos; Risco de extravio de cartões ou chaves.</td>
+                    </tr>
+                    <tr>
+                        <td>Autenticação Lógica</td>
+                        <td>Praticidade; Facilidade de integração com sistemas; Atualizações rápidas.</td>
+                        <td>Vulnerável a ataques digitais (phishing, vazamento de senhas); Depende da conscientização do usuário.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="conclusao">
+            <h2>Conclusão</h2>
+            <p>A escolha do mecanismo de autenticação ideal depende do contexto e do nível de segurança necessário. 
+            Em muitos casos, a combinação entre métodos físicos e lógicos é a melhor solução para proteger tanto o ambiente físico quanto os sistemas digitais.</p>
+        </section>
+
+        <footer>
+            <p>Trabalho em grupo - Disciplina de Segurança da Informação</p>
+        </footer>
+
+        <script src="script/main.js"></script>    
+    </main>
+</body>
+</html>
